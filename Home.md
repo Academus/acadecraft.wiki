@@ -1,1 +1,1 @@
-Welcome to the acadecraft wiki!
+Welcome to the Acadecraft wiki. From here you can learn our [[rules]], the [[people that enforce them|Staff]], and (if you're a moderator) [[information about your tools|Moderation]].
