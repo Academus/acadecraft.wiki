@@ -11,7 +11,7 @@ But you also have access to the special `/lookup` command. You can use this comm
 
 ![image](https://user-images.githubusercontent.com/2646487/56085188-0a6f9900-5df4-11e9-9af3-f2e06a52af02.png)
 
-Lastly, as a moderator, remember that you are also expected to follow our rules to an even higher standard than normal players.
+Lastly, as a moderator, remember that you are also expected to follow our rules to an even higher standard than normal players. To prove that you actually read this document, send 3 random emoji to the person that sent this to you.
 
 ## Moderation Cheatsheet
 
