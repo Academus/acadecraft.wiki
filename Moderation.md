@@ -1,3 +1,5 @@
+Your primary goal as a moderator is to make sure that nobody is violating our [[rules]]. We trust your judgement, so if you feel that someone is being generally disruptive and deserves some sort of punishment, even it doesn't _technically_ fall within the rules, you have final say. Just make sure to provide some sort of reason.
+
 If you are a moderator, you have these (expected) powers:
 
 - `/kick` users
@@ -8,3 +10,17 @@ If you are a moderator, you have these (expected) powers:
 But you also have access to the special `/lookup` command. You can use this command to figure out who a Minecraft player really is and then subsequently perform an action on their Academus account. To use it, provide a player's username to the command. For example, `/lookup tjhorner`:
 
 ![image](https://user-images.githubusercontent.com/2646487/56085188-0a6f9900-5df4-11e9-9af3-f2e06a52af02.png)
+
+## Moderation Cheatsheet
+
+Required parameters are `<angle-bracketed>` and optional ones are `[square-bracketed]`.
+
+### Kick a user
+
+`/kick <username> [reason]`
+
+### Temp-ban a user
+
+`/tempban <username> <datediff> <reason>`
+
+`datediff` can be expressed in years, months, weeks, days, etc. Example: `3d` for 3 days.
