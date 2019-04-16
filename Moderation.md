@@ -2,8 +2,10 @@ Your primary goal as a moderator is to make sure that nobody is violating our [[
 
 If you are a moderator, you have these (expected) powers:
 
+- `/mute` users
 - `/kick` users
 - `/tempban` users
+- `/jail` users
 - `/fly` and `/vanish`
 - CoreProtect's `/co inspect` and `/co lookup` (read more about those [here](http://minerealm.com/community/viewtopic.php?f=32&t=6781&p=82240))
 
@@ -15,7 +17,11 @@ Lastly, as a moderator, remember that you are also expected to follow our rules 
 
 ## Moderation Cheatsheet
 
-Required parameters are `<angle-bracketed>` and optional ones are `[square-bracketed]`.
+Required parameters are `<angle-bracketed>` and optional ones are `[square-bracketed]`. `datediff` parameters can be expressed in years, months, weeks, days, etc. Example: `3d` for 3 days.
+
+### Mute/unmute a user
+
+`/mute <username> [datediff]`
 
 ### Kick a user
 
@@ -25,4 +31,8 @@ Required parameters are `<angle-bracketed>` and optional ones are `[square-brack
 
 `/tempban <username> <datediff> <reason>`
 
-`datediff` can be expressed in years, months, weeks, days, etc. Example: `3d` for 3 days.
+### Jail/unjail a user
+
+`/jail <username> <jail> [datediff]`
+
+You can get the current jail names with `/jails`.
