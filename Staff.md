@@ -9,4 +9,6 @@ Here's the list of people you should listen to.
 
 ## Moderators
 
-TBD! If you'd like to become a moderator, make sure to [apply](https://forms.gle/okiLecj3Dt6ZREhK9)!
+- AEJ752
+- quin4me
+- TheEdgyDev
