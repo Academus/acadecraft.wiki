@@ -11,6 +11,8 @@ But you also have access to the special `/lookup` command. You can use this comm
 
 ![image](https://user-images.githubusercontent.com/2646487/56085188-0a6f9900-5df4-11e9-9af3-f2e06a52af02.png)
 
+Lastly, as a moderator, remember that you are also expected to follow our rules to an even higher standard than normal players.
+
 ## Moderation Cheatsheet
 
 Required parameters are `<angle-bracketed>` and optional ones are `[square-bracketed]`.
