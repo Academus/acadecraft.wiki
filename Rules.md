@@ -13,6 +13,7 @@ The rules for this server closely follow our [Community Guidelines](https://acad
 Minecraft specific rules:
 
 - You must have an Academus account with an integration linked to do basically anything (chat, interact with the world, etc.)
+- This server has Factions installed, but factions are peaceful by default. You can change this by doing `/f flag set peaceful no`.
 - No unnecessary griefing. For example, if you discover a house built in the wilderness, please don't just destroy it. It helps everyone have a good time.
   - If you destroy a structure that moderators have rolled back from being destroyed, you will receive up to 2 warnings then be banned permanently.
 - In an extension of our Community Guidelines, please do be especially respectful to staff and moderators. They're just trying to do their jobs. Failure to do so will result in up to 2 warnings then a permaban.
