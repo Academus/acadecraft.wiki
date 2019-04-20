@@ -17,6 +17,8 @@ Minecraft specific rules:
 - In an extension of our Community Guidelines, please do be especially respectful to staff and moderators. They're just trying to do their jobs. Failure to do so will result in up to 2 warnings then a permaban.
 - If you dismiss a staff member's request with "but it's not against the rules!" you will be banned. **Permanently. No appeal. Staff have final say.**
 
+If you don't like how we run this server, go somewhere else. There are tons of other servers you could go on.
+
 Being generally disruptive (spamming, etc.) will also not be tolerated.
 
 If you are found violating one of these rules, one of our moderators will take action (whether that be a kick, temp ban, or something else is up to them). **Staff members have final say in all decisions.**
