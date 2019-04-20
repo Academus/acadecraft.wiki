@@ -4,6 +4,7 @@ The rules for this server closely follow our [Community Guidelines](https://acad
 - Keep things mostly school appropriate
   - As teenagers ourselves, we understand that we're not always in line with what schools define as "appropriate". For example, stuff like mild cussing and non-offensive memes are okay.
 - Don't use racial slurs or other discriminatory language
+  - We have a ZERO-TOLERANCE policy for slurs or personal attacks. If you are found violating this rule, this is grounds for a PERMANENT BAN.
 - Don't personally attack any other students
 - Don't do anything that you might regret in the future
 - Don't attempt to impersonate Academus staff
@@ -14,6 +15,7 @@ Minecraft specific rules:
 - No unnecessary griefing. For example, if you discover a house built in the wilderness, please don't just destroy it. It helps everyone have a good time.
   - If you destroy a structure that moderators have rolled back from being destroyed, you will receive up to 2 warnings then be banned permanently.
 - In an extension of our Community Guidelines, please do be especially respectful to staff and moderators. They're just trying to do their jobs. Failure to do so will result in up to 2 warnings then a permaban.
+- If you dismiss a staff member's request with "but it's not against the rules!" you will be banned. **Permanently. No appeal. Staff have final say.**
 
 Being generally disruptive (spamming, etc.) will also not be tolerated.
 
