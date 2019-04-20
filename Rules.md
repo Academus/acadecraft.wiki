@@ -15,6 +15,7 @@ Minecraft specific rules:
 - No unnecessary griefing. For example, if you discover a house built in the wilderness, please don't just destroy it. It helps everyone have a good time.
   - If you destroy a structure that moderators have rolled back from being destroyed, you will receive up to 2 warnings then be banned permanently.
 - In an extension of our Community Guidelines, please do be especially respectful to staff and moderators. They're just trying to do their jobs. Failure to do so will result in up to 2 warnings then a permaban.
+- No external hacks or cheats.
 - If you dismiss a staff member's request with "but it's not against the rules!" you will be banned. **Permanently. No appeal. Staff have final say.**
 
 If you don't like how we run this server, go somewhere else. There are tons of other servers you could go on.
